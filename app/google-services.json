@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "223392555009",
+    "project_id": "syncmusicapp-582ce",
+    "storage_bucket": "syncmusicapp-582ce.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:223392555009:android:2e88d7f1fd1b534070a000",
+        "android_client_info": {
+          "package_name": "com.example.sync"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCCYf1mVFoZxPHGCeWMxBYehk7uC38toPs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:223392555009:android:bcdf6732fa9956bc70a000",
+        "android_client_info": {
+          "package_name": "com.example.syncmusicapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCCYf1mVFoZxPHGCeWMxBYehk7uC38toPs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
